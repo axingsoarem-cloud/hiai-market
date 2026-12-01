@@ -1,8 +1,8 @@
 window.HIAI_RECOGNITION = {
   schemaVersion: 1,
   title: '全球知名模型',
-  checkedAt: '2026-11-08T00:00:00+08:00',
-  nextReviewAt: '2026-12-01T09:00:00+08:00',
+  checkedAt: '2026-12-01T17:12:17+08:00',
+  nextReviewAt: '2027-01-01T09:00:00+08:00',
   schedule: '每月 1 日 09:00（北京时间）',
   method: 'HiAi 知名度参考顺序：优先参考公开 AI 产品使用热度，再补充主流开发者生态中的系列；不是统一官方知名度榜单，也不是模型能力排名。',
   source: {

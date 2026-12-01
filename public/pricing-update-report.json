@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-23T08:35:22.270Z",
+  "checkedAt": "2026-12-01T17:01:05.284Z",
   "status": "partial",
   "schedule": "每天北京时间09:00（UTC 01:00）",
   "sources": [
@@ -8,7 +8,7 @@
       "status": "ok",
       "models": 1,
       "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
-      "evidenceHash": "b61db7d97374d37819b4dcdd41e86aa2d6bfa4d50bf059e700327727a4462e02"
+      "evidenceHash": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157"
     },
     {
       "id": "zai",
@@ -32,7 +32,7 @@
     {
       "id": "xai",
       "status": "failed",
-      "error": "HTTP_404",
+      "error": "REDIRECT_HOST_CHANGED",
       "sourceUrl": "https://docs.x.ai/developers/models"
     }
   ],

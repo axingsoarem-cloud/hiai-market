@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T15:02:16.285Z",
+  "checkedAt": "2026-12-11T16:04:24.102Z",
   "status": "partial",
   "schedule": "每天北京时间09:00（UTC 01:00）",
   "sources": [
@@ -15,7 +15,7 @@
       "status": "ok",
       "models": 1,
       "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
-      "evidenceHash": "47d99134e4ff677af65c5a24cbf2f0d86f726ab7d25df098e9866269e3972c6f"
+      "evidenceHash": "0ccdc6c751c893488104cfff4575add3a5ddd8f2235479789e1d1487497420fd"
     },
     {
       "id": "anthropic",

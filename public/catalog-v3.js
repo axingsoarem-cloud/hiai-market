@@ -168,8 +168,8 @@ window.HIAI_CATALOG = {
             "unit": "百万 tokens",
             "currency": "USD",
             "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
-            "updatedAt": "2026-12-10T15:02:16.285Z",
-            "checkedAt": "2026-12-10T15:02:16.285Z",
+            "updatedAt": "2026-12-11T16:04:24.102Z",
+            "checkedAt": "2026-12-11T16:04:24.102Z",
             "status": "verified",
             "method": "official-source-parser",
             "evidenceHash": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157"
@@ -347,11 +347,11 @@ window.HIAI_CATALOG = {
             "unit": "百万 tokens",
             "currency": "USD",
             "sourceUrl": "https://docs.z.ai/guides/overview/pricing",
-            "updatedAt": "2026-12-10T15:02:16.285Z",
-            "checkedAt": "2026-12-10T15:02:16.285Z",
+            "updatedAt": "2026-12-11T16:04:24.102Z",
+            "checkedAt": "2026-12-11T16:04:24.102Z",
             "status": "verified",
             "method": "official-source-parser",
-            "evidenceHash": "47d99134e4ff677af65c5a24cbf2f0d86f726ab7d25df098e9866269e3972c6f"
+            "evidenceHash": "0ccdc6c751c893488104cfff4575add3a5ddd8f2235479789e1d1487497420fd"
           },
           "officialPlaygroundUrl": "https://chat.z.ai/",
           "officialPlaygroundScope": "brand-portal",
@@ -593,7 +593,7 @@ window.HIAI_CATALOG = {
             "method": "official-page-manual-verification",
             "tier": "Standard；Short context（以官方档位定义为准）",
             "note": "仅基础输入/输出价格，缓存、工具、特殊模态及其他档位另计。",
-            "checkedAt": "2026-12-10T15:02:16.285Z",
+            "checkedAt": "2026-12-11T16:04:24.102Z",
             "lastError": "未取得同型号、同档位官方价格；保留已有价格及其核验时间。"
           },
           "officialPlaygroundUrl": "https://platform.openai.com/playground",
@@ -660,7 +660,7 @@ window.HIAI_CATALOG = {
             "method": "official-page-manual-verification",
             "tier": "Standard；Short context（以官方档位定义为准）",
             "note": "仅基础输入/输出价格，缓存、工具、特殊模态及其他档位另计。",
-            "checkedAt": "2026-12-10T15:02:16.285Z",
+            "checkedAt": "2026-12-11T16:04:24.102Z",
             "lastError": "未取得同型号、同档位官方价格；保留已有价格及其核验时间。"
           },
           "officialPlaygroundUrl": "https://platform.openai.com/playground",
@@ -794,7 +794,7 @@ window.HIAI_CATALOG = {
             "method": "official-page-manual-verification",
             "tier": "Standard；Global",
             "note": "仅基础输入/输出价格，缓存、工具、特殊模态及其他档位另计。",
-            "checkedAt": "2026-12-10T15:02:16.285Z",
+            "checkedAt": "2026-12-11T16:04:24.102Z",
             "lastError": "未取得同型号、同档位官方价格；保留已有价格及其核验时间。"
           },
           "officialPlaygroundUrl": "https://platform.claude.com/playground",
@@ -853,7 +853,7 @@ window.HIAI_CATALOG = {
             "method": "official-page-manual-verification",
             "tier": "Standard；Global",
             "note": "仅基础输入/输出价格，缓存、工具、特殊模态及其他档位另计。",
-            "checkedAt": "2026-12-10T15:02:16.285Z",
+            "checkedAt": "2026-12-11T16:04:24.102Z",
             "lastError": "未取得同型号、同档位官方价格；保留已有价格及其核验时间。"
           },
           "officialPlaygroundUrl": "https://platform.claude.com/playground",
@@ -1688,7 +1688,7 @@ window.HIAI_CATALOG = {
             "method": "official-page-manual-verification",
             "tier": "Standard",
             "note": "仅基础输入/输出价格，缓存、工具、特殊模态及其他档位另计。",
-            "checkedAt": "2026-12-10T15:02:16.285Z",
+            "checkedAt": "2026-12-11T16:04:24.102Z",
             "lastError": "未取得同型号、同档位官方价格；保留已有价格及其核验时间。"
           },
           "officialPlaygroundUrl": "https://console.x.ai/team/default/chat?model=grok-4.7",

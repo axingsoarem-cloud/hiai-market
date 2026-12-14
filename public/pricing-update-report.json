@@ -1,14 +1,13 @@
 {
-  "checkedAt": "2026-12-13T14:08:50.756Z",
+  "checkedAt": "2026-12-14T15:16:01.617Z",
   "status": "partial",
   "schedule": "每天北京时间09:00（UTC 01:00）",
   "sources": [
     {
       "id": "deepseek",
-      "status": "ok",
-      "models": 1,
-      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/",
-      "evidenceHash": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157"
+      "status": "failed",
+      "error": "MODEL_COLUMN_ORDER_CHANGED",
+      "sourceUrl": "https://api-docs.deepseek.com/quick_start/pricing/"
     },
     {
       "id": "zai",
@@ -37,10 +36,10 @@
     }
   ],
   "updatedModels": [
-    "deepseek/deepseek-v4.1-flash-1017",
     "z-ai/glm-5.3-flashx-legal"
   ],
   "retainedModels": [
+    "deepseek/deepseek-v4.1-flash-1017",
     "openai/gpt-6.1-terra",
     "openai/gpt-6-luna",
     "anthropic/claude-opus-5.5",
@@ -106,8 +105,8 @@
   ],
   "counts": {
     "total": 62,
-    "updated": 2,
-    "retained": 5,
+    "updated": 1,
+    "retained": 6,
     "unsupported": 55
   }
 }
